@@ -9,8 +9,6 @@ server/database/*.db-shm
 server/database/*.db-wal
 
 # Env
-.env
-.env.local
 .env.*.local
 
 # Logs
@@ -22,5 +20,8 @@ npm-debug.log*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
